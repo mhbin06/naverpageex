@@ -1,0 +1,169 @@
+﻿* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  background: linear-gradient(180deg, #f4f8f3 0%, #ffffff 50%);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+.topbar {
+  max-width: 1120px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.top-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.login-btn {
+  border: 1px solid #03c75a;
+  color: #03c75a;
+  background: #fff;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 28px auto;
+  padding: 0 20px 30px;
+}
+
+.search-section {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.logo {
+  color: #03c75a;
+  font-size: 72px;
+  letter-spacing: -2px;
+  margin-bottom: 16px;
+  font-weight: 900;
+}
+
+.search-wrap {
+  margin: 0 auto;
+  max-width: 700px;
+  display: flex;
+  border: 3px solid #03c75a;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.search-wrap input {
+  flex: 1;
+  border: none;
+  font-size: 18px;
+  padding: 16px 20px;
+  outline: none;
+}
+
+.search-wrap button {
+  border: none;
+  background: #03c75a;
+  color: #fff;
+  font-weight: 800;
+  padding: 0 28px;
+  cursor: pointer;
+}
+
+.quick-menu {
+  margin-top: 16px;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.quick-menu a {
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 8px 14px;
+  border-radius: 999px;
+  color: #374151;
+  font-size: 14px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.news ul {
+  padding-left: 18px;
+  line-height: 1.8;
+}
+
+.weather {
+  text-align: center;
+}
+
+.temp {
+  color: #03c75a;
+  font-size: 48px;
+  font-weight: 900;
+  margin: 8px 0;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chips span {
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .logo {
+    font-size: 54px;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-wrap {
+    max-width: 100%;
+  }
+}
